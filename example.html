@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>โปรไฟล์สุดเท่</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&display=swap');
+
+    body {
+      font-family: 'Kanit', sans-serif;
+      background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364);
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+    }
+
+    .card {
+      background: rgba(0, 0, 0, 0.7);
+      border: 2px solid #00ffff;
+      border-radius: 20px;
+      padding: 40px 30px;
+      text-align: center;
+      width: 350px;
+      box-shadow: 0 0 30px #00ffff88;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 40px #00ffffcc;
+    }
+
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 4px solid #00ffff;
+      object-fit: cover;
+      margin-bottom: 20px;
+      box-shadow: 0 0 15px #00ffffaa;
+    }
+
+    h2 {
+      color: #00ffff;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    p {
+      color: #ddd;
+      font-size: 18px;
+      margin: 6px 0;
+    }
+
+    footer {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #888;
+    }
+
+    .glow {
+      text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img src="img2/aong.jpg" alt="ภาพของฉัน" class="profile-img">
+    <h2 class="glow">ชื่อ: นายศุภกร จัลวรรณา</h2>
+    <p>ชั้น: ปวช2กลุ่ม1 IT</p>
+    <p>เลขที่: 67219010013</p>
+    <footer>วิทยาลัยเทคนิคเลย</footer>
+  </div>
+
+</body>
+</html>
